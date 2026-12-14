@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0",
-  "notes": "Oryne v0.4.0\n\n- 升级 Pi SDK（pi-ai / pi-agent-core）至 1.10.0，增强流式与工具调用稳定性\n- 新增多轮「编剧助手」对话：SQLite 持久化、自主查阅人物/设定/前文与长期记忆、受控写工具人工审批门禁，以及独立「编剧助手」模型任务路由\n- 新增基于工具主动查证的「深度一致性检查」模式\n- 重构右侧 Agent 面板为「对话 / 工具 / 记录」三视图：全部核心创作工具一屏直出，支持 / 快捷指令、全链路实时阶段反馈、折叠聚合工具列表与折叠窄条快捷直达\n- 修复编辑器自动保存/TTS/选区改写、章节树、世界模型编辑、全文检索与导入导出等多项问题\n- 优化 macOS 安装体验：新增终端一键安装命令与更清晰的解除拦截指引",
-  "pub_date": "2026-12-14T07:51:54.123Z",
+  "version": "0.4.1",
+  "notes": "Oryne v0.4.1\n\n- 修复右上角窗口关闭按钮无效的问题（补齐 Tauri 2 `core:window:allow-destroy` 权限并加固关闭前刷盘流程）\n- 重构左侧边栏：统一左右栏顶栏与折叠/展开按钮位置，升级为单行自适应工作区导航，收纳项目/章节操作至精简菜单，并保持章节目录常驻直达\n- 全面重设计「人物 / 世界 / 时间线 / 记忆 / 统计」五大工作区页面：统一阅读栏与页头体系，新增多维度筛选检索、点击章节直达编辑器、月度预算进度条、模型占比分析、存储与高频版本章节排行及运行历史检索",
+  "pub_date": "2026-12-14T08:59:42.248Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUU5NeWNhSVFtUlhscFI2QUZOeDg1NERPSXIyZHRNSjZ4QUNzS2kydFpuZkZnazNmQWk0YVkzOGpaK2xiSEpBSzN0NzZSdEVhM3Z6M1hmcHZJdnVwN1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0NjkyCWZpbGU6T3J5bmVfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCmNVSW5XdUhseXU1dXI2ZVYrQXUwOE5iTCtDSXdWeGdEckM3QXNudy9rYTBmSG9reUNNSVU2Y0xRd3dqY0djS2RCRGhLTVVqRnRldXR3eHYwKzE4TUN3PT0K",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUhyUjVPTjBNWEMvdjRCRTBuYTl2THcrSXlOZmk5WHB2dk1XM1RleWhuVVFoYmFFaC9DSmZ6UUJiMXdwejJjSm40eUFsUGcxRlF5Q2pUeld2b1JDd0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4NzUzCWZpbGU6T3J5bmVfMC40LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4xCjN0dnBGWGlsWjBKd1VWakU4VStWSVBUaEN6aTdsRkFiY2tTV0NGUFZCWmFYc09oK3VjNUtmRWw1YzEwQWNHNi92M3BuUE5DbTFXeHB1T3F5eFdibkRnPT0K",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.1/Oryne_0.4.1_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUU5KWkgrV21oWnJDVWlMc25XVUhNKytVelpSeTdIWFM0cHhMeGU0eXhjdjM2U3R2a3c5dTJ2dmxXY3lkSnNxSlNmSGNWWTdQTzUvK0luWkVQVUJ1TEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0MjE0CWZpbGU6T3J5bmUuYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wCmk4NGYySC9FWWhLRHppdWNiclFiWXZlb0NpU3lSYi9xdm9ad2dIcFluN2QvaHNPSkdaWlA4U3gyNG9KWERnNGpsZzAxREJLMnNMRGpIWDNPbWpEdENnPT0K",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUY2dngrZE14OG9wbjNFS2xycXJrVWJJZnVMeWFxSTh5Q2hJWVBJbXNVcDQzVUJoS3BKR2VDcHZtMlBhZWFyNkpRbS9JQnMzdlBDZlAyTWxLZDlNbHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4MzA5CWZpbGU6T3J5bmUuYXBwLnRhci5negl2ZXJzaW9uOjAuNC4xCkNxZnZjamdEeGFoUE1MaFZ5eXJXL0lhVkJCR2JaNy9sQnZGZmxXVnFGQkdwMGFodU1MV0pqUEJEbWFiOUdxSURMMnV3REZqVFROcnlIc1JlUkdQSUFnPT0K",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.1/Oryne_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUMzMzB1ci80K1lmWmJ4TDNMUmI1ZVZyWUF0OHhzb2dXOXBMWktWd2EwWDR4Q1doYlhDQURJdDlXcHlzK3UxVFRaQXp6c1JrYm1GWWVMeEVOMFc5S3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0NjEzCWZpbGU6T3J5bmVfMC40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMApicStBY2UxcDROelY2UTNQMzRpZUdGRjI0VjVFbEtNcE9PUUZ1K2dGOTNtWlBESEFQdUl1VEJpYTkrTE5hMlNrQ2Z0cEt2aytYc0pveGhxYVJWdlZDQT09Cg==",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_0.4.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUVVR0h3SUgydnM2YWxOSmtDZHZtQUx3U05jTWl3Skh2UmZyWXZoVUd4RXFTUFdjNGdxSE5iZDY0OS9EeURROEttTE1vSkdteHU4UmRFVzdYbXJRd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4NjE1CWZpbGU6T3J5bmVfMC40LjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMQpKdkdMRFFtN2U3U1lTLzZUbk5aaERHZUFDV3BmQ2QxRWJ5a0NjM1RRa3B6Wmk3MkF4dFZhTmxvSEQwaklHL1VtYmxWaGVFRzBEN3N4MDhEL1BHRUFEQT09Cg==",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.1/Oryne_0.4.1_amd64.AppImage"
     }
   }
 }
