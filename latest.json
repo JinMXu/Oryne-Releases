@@ -1,19 +1,19 @@
 {
-  "version": "0.3.2",
-  "notes": "Oryne v0.3.2 发布说明见主仓库 Release。",
-  "pub_date": "2026-11-02T06:12:49.350Z",
+  "version": "0.4.0",
+  "notes": "Oryne v0.4.0\n\n- 升级 Pi SDK（pi-ai / pi-agent-core）至 1.10.0，增强流式与工具调用稳定性\n- 新增多轮「编剧助手」对话：SQLite 持久化、自主查阅人物/设定/前文与长期记忆、受控写工具人工审批门禁，以及独立「编剧助手」模型任务路由\n- 新增基于工具主动查证的「深度一致性检查」模式\n- 重构右侧 Agent 面板为「对话 / 工具 / 记录」三视图：全部核心创作工具一屏直出，支持 / 快捷指令、全链路实时阶段反馈、折叠聚合工具列表与折叠窄条快捷直达\n- 修复编辑器自动保存/TTS/选区改写、章节树、世界模型编辑、全文检索与导入导出等多项问题\n- 优化 macOS 安装体验：新增终端一键安装命令与更清晰的解除拦截指引",
+  "pub_date": "2026-12-14T07:51:54.123Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUxnSHBVOUZDOFFLd1lWM3NLTUxxalA1Tm9wMjlFdlA4ZUZ2WDNXcE1xdEU1OStLYUNYdEZlRy96UWQ1em11anhSMUo4ZVh1aU5KOElWU3ZlN3NySndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTk5OTIyCWZpbGU6T3J5bmVfMC4zLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4yCm56TWdsSVFqQVJ1NE5PeGlNMzBJMWNOTHVhTHJlUXZ3dE5GY0dIWjRnS0ZNTTkyZUVkY2tkcFR5SFRlc3pEQ2FwSHJVMUZ5bFJyU1RDNUwyVU44dkRRPT0K",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.3.2/Oryne_0.3.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUU5NeWNhSVFtUlhscFI2QUZOeDg1NERPSXIyZHRNSjZ4QUNzS2kydFpuZkZnazNmQWk0YVkzOGpaK2xiSEpBSzN0NzZSdEVhM3Z6M1hmcHZJdnVwN1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0NjkyCWZpbGU6T3J5bmVfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCmNVSW5XdUhseXU1dXI2ZVYrQXUwOE5iTCtDSXdWeGdEckM3QXNudy9rYTBmSG9reUNNSVU2Y0xRd3dqY0djS2RCRGhLTVVqRnRldXR3eHYwKzE4TUN3PT0K",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_0.4.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUVBwakpDTlNsa2pGa01TdThTa2p1MlJNVjd2UUtmYWMyc2lJcjUwc09oQzRBbmRTSVdFYnRGb1FxOFlBTEJtNTdaenFFZk9qSDI3WGVBK0I5TVNtaWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTk5NDA3CWZpbGU6T3J5bmUuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4yClV0KzNJcmxwYjRRdjFtdnhUNDhBd0VKOHhzTEhqVFB3cm90UTkzTTk3UHdJSEVpbHBMTS9kWVBCNzhxdFI3QTdIbHVFM05MOGZteDB2Wng3QVM3MkJBPT0K",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.3.2/Oryne_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUU5KWkgrV21oWnJDVWlMc25XVUhNKytVelpSeTdIWFM0cHhMeGU0eXhjdjM2U3R2a3c5dTJ2dmxXY3lkSnNxSlNmSGNWWTdQTzUvK0luWkVQVUJ1TEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0MjE0CWZpbGU6T3J5bmUuYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wCmk4NGYySC9FWWhLRHppdWNiclFiWXZlb0NpU3lSYi9xdm9ad2dIcFluN2QvaHNPSkdaWlA4U3gyNG9KWERnNGpsZzAxREJLMnNMRGpIWDNPbWpEdENnPT0K",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUU5jNk5GUloxaTdoOWtjWDFSZE1zVUVYSEtMWmEyb0F6SFpyYXliRlo0OWd4WHRCS3loUHVJdkhiZ1FTRlBETExPa3V2dXNpemhIQ2trL01qVG1weWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNTk5ODAzCWZpbGU6T3J5bmVfMC4zLjJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMgpZRWJmSmIwOGJuM2psb2JUWnNiei80UVJTNk04cGxseENQRE5GSkZBalhoMldyN2tTM1RCMkpWU2NNUGlZM2kzZEZLWXlPNEdCY3JDSHpxQVhzMkpBUT09Cg==",
-      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.3.2/Oryne_0.3.2_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTZadEhQcnNhUUMzMzB1ci80K1lmWmJ4TDNMUmI1ZVZyWUF0OHhzb2dXOXBMWktWd2EwWDR4Q1doYlhDQURJdDlXcHlzK3UxVFRaQXp6c1JrYm1GWWVMeEVOMFc5S3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0NjEzCWZpbGU6T3J5bmVfMC40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMApicStBY2UxcDROelY2UTNQMzRpZUdGRjI0VjVFbEtNcE9PUUZ1K2dGOTNtWlBESEFQdUl1VEJpYTkrTE5hMlNrQ2Z0cEt2aytYc0pveGhxYVJWdlZDQT09Cg==",
+      "url": "https://github.com/JinMXu/Oryne-Releases/releases/download/v0.4.0/Oryne_0.4.0_amd64.AppImage"
     }
   }
 }
